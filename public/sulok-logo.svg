@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" fill="none">
+  <defs>
+    <linearGradient id="goldMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="40%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="silverMain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+  </defs>
+  <rect width="520" height="340" rx="28" fill="#04050A" />
+
+  <!-- Royal Crown -->
+  <path d="M214 68L204 34L232 50L256 22L280 50L308 34L298 68H214Z" fill="url(#goldMain)" stroke="#FEF9C3" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="204" cy="30" r="4" fill="#FEF08A" />
+  <circle cx="256" cy="18" r="5" fill="#FEF08A" />
+  <circle cx="308" cy="30" r="4" fill="#FEF08A" />
+  <rect x="212" y="70" width="88" height="7" rx="3.5" fill="url(#goldMain)" />
+
+  <!-- Stylized S -->
+  <path d="M294 94C282 81 260 78 240 82C219 86 206 98 206 112C206 128 226 135 252 140C274 144 283 149 283 159C283 171 269 179 248 179C230 179 214 172 205 162L190 181C203 194 226 201 249 201C283 201 309 184 309 157C309 136 289 127 261 122C239 118 231 113 231 105C231 97 241 92 257 92C270 92 281 97 288 105L294 94Z" fill="url(#silverMain)" stroke="url(#goldMain)" stroke-width="3" />
+
+  <!-- Orbital Gold Ring -->
+  <path d="M170 158C152 134 191 96 262 84C317 74 355 88 341 114C331 133 292 153 245 161" stroke="url(#goldMain)" stroke-width="5.5" stroke-linecap="round" />
+
+  <!-- Controller -->
+  <g transform="translate(296, 138)">
+    <path d="M16 10C9 10 4 15 2 23L0 39C-1 45 3 50 8 50C12 50 15 47 19 42L24 35H50L55 42C59 47 62 50 66 50C71 50 75 45 74 39L72 23C70 15 65 10 58 10H16Z" fill="#070912" stroke="url(#goldMain)" stroke-width="3" />
+    <path d="M17 20V31M11.5 25.5H22.5" stroke="#FEF08A" stroke-width="3" stroke-linecap="round" />
+    <circle cx="56" cy="21" r="2.3" fill="#FEF08A" />
+    <circle cx="61" cy="26" r="2.3" fill="#FEF08A" />
+    <circle cx="51" cy="26" r="2.3" fill="#FEF08A" />
+    <circle cx="56" cy="31" r="2.3" fill="#FEF08A" />
+  </g>
+
+  <!-- SULOK Wordmark -->
+  <text x="260" y="242" text-anchor="middle" font-family="Outfit, Arial Black, sans-serif" font-weight="900" font-style="italic" font-size="48" letter-spacing="5" fill="url(#silverMain)">SULOK</text>
+
+  <!-- GAMES HUB + Speed Lines -->
+  <line x1="66" y1="264" x2="128" y2="264" stroke="url(#goldMain)" stroke-width="3" stroke-linecap="round" />
+  <line x1="78" y1="272" x2="128" y2="272" stroke="url(#goldMain)" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="90" y1="280" x2="128" y2="280" stroke="url(#goldMain)" stroke-width="2" stroke-linecap="round" />
+
+  <text x="260" y="278" text-anchor="middle" font-family="Outfit, Arial Black, sans-serif" font-weight="800" font-size="25" letter-spacing="3.5" fill="url(#goldMain)">GAMES HUB</text>
+
+  <line x1="392" y1="264" x2="454" y2="264" stroke="url(#goldMain)" stroke-width="3" stroke-linecap="round" />
+  <line x1="392" y1="272" x2="442" y2="272" stroke="url(#goldMain)" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="392" y1="280" x2="430" y2="280" stroke="url(#goldMain)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Tagline -->
+  <text x="260" y="302" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="700" font-style="italic" font-size="11.5" letter-spacing="2.2" fill="#F8FAFC">YOUR GAME. YOUR POWER. YOUR HUB.</text>
+
+  <!-- Bottom Star Divider -->
+  <line x1="142" y1="320" x2="244" y2="320" stroke="url(#goldMain)" stroke-width="2" stroke-linecap="round" />
+  <path d="M260 310L262.8 317.2L270 320L262.8 322.8L260 330L257.2 322.8L250 320L257.2 317.2L260 310Z" fill="#FEF08A" />
+  <line x1="276" y1="320" x2="378" y2="320" stroke="url(#goldMain)" stroke-width="2" stroke-linecap="round" />
+</svg>

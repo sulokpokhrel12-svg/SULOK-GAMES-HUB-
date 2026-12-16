@@ -1,0 +1,6 @@
+{
+  "name": "SULOK GAMES HUB",
+  "description": "SULOK GAMES HUB — YOUR GAME. YOUR POWER. YOUR HUB. Premium gaming top-up center for Free Fire Diamonds, PUBG Mobile UC, Mobile Legends Diamonds, and Roblox Robux.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

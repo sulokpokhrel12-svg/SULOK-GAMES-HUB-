@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="45%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="200" rx="28" fill="#05070E" />
+  <rect x="3" y="3" width="234" height="194" rx="25" stroke="url(#goldGrad)" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Royal Crown -->
+  <path d="M84 52L76 28L98 40L116 18L134 40L156 28L148 52H84Z" fill="url(#goldGrad)" stroke="#FEF3C7" stroke-width="1.2" stroke-linejoin="round" />
+  <circle cx="76" cy="25" r="3" fill="#FDE68A" />
+  <circle cx="116" cy="15" r="3.8" fill="#FDE68A" />
+  <circle cx="156" cy="25" r="3" fill="#FDE68A" />
+  <rect x="83" y="53" width="66" height="6" rx="3" fill="url(#goldGrad)" />
+
+  <!-- Metallic S -->
+  <path d="M144 74C135 64 118 62 103 65C87 68 77 77 77 88C77 101 92 106 112 110C129 113 136 117 136 125C136 134 125 140 109 140C95 140 83 135 76 127L65 142C75 152 92 157 110 157C136 157 156 144 156 123C156 107 141 100 119 96C102 93 96 89 96 83C96 77 104 73 116 73C126 73 134 77 139 83L144 74Z" fill="url(#silverGrad)" stroke="url(#goldGrad)" stroke-width="2.5" />
+
+  <!-- Golden Orbital Swoosh -->
+  <path d="M52 126C39 107 69 78 122 68C164 60 192 71 182 91C174 106 145 121 109 127" stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" />
+
+  <!-- Gamepad Controller Accent -->
+  <g transform="translate(148, 114)">
+    <path d="M12 8C7 8 3 12 2 18L0 30C-1 35 2 39 6 39C9 39 11 37 14 33L18 28H38L42 33C45 37 47 39 50 39C54 39 57 35 56 30L54 18C53 12 49 8 44 8H12Z" fill="#090D1A" stroke="url(#goldGrad)" stroke-width="2.4" />
+    <path d="M13 16V24M9 20H17" stroke="#FDE68A" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="42" cy="17" r="1.8" fill="#FDE68A" />
+    <circle cx="46" cy="21" r="1.8" fill="#FDE68A" />
+    <circle cx="38" cy="21" r="1.8" fill="#FDE68A" />
+    <circle cx="42" cy="25" r="1.8" fill="#FDE68A" />
+  </g>
+
+  <!-- Bottom Star Accent -->
+  <path d="M120 168L122.5 174.5L129 177L122.5 179.5L120 186L117.5 179.5L111 177L117.5 174.5L120 168Z" fill="#FDE68A" />
+  <line x1="48" y1="177" x2="104" y2="177" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+  <line x1="136" y1="177" x2="192" y2="177" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+</svg>
