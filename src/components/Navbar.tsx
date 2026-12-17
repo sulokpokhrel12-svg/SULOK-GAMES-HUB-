@@ -25,7 +25,7 @@ interface NavbarProps {
 export function BrandLogoMark({ logoUrl }: { logoUrl?: string }) {
   return (
     <img
-      src={logoUrl || '/sulok-mark.svg'}
+      src={logoUrl || '/SULOK-GAMES-HUB-/sulok-mark.svg'}
       alt="SULOK GAMES HUB logo"
       referrerPolicy="no-referrer"
       className="w-10 h-10 rounded-xl object-contain border border-amber-400/35 bg-[#05060a] animate-logo-emblem shrink-0"
@@ -212,7 +212,7 @@ export function Footer({
         <div className="md:col-span-2 space-y-3">
           <div className="flex items-center gap-3">
             <img
-              src={settings.logoUrl || '/sulok-logo.svg'}
+              src={settings.logoUrl || '/SULOK-GAMES-HUB-/sulok-logo.svg'}
               alt="SULOK GAMES HUB logo"
               referrerPolicy="no-referrer"
               className="h-20 w-auto rounded-xl border border-amber-400/25 bg-[#04050a] object-contain"
